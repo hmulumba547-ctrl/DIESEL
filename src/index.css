@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* DIESEL ✖ Stadium Ambiance & Glows */
+.bg-stadium-midnight {
+  background-color: #070D1E;
+  background-image: 
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 77, 152, 0.28), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 90% 10%, rgba(165, 0, 68, 0.18), transparent 60%),
+    radial-gradient(circle at 10% 90%, rgba(0, 77, 152, 0.12), transparent 40%);
+}
+
+.bg-stadium-card {
+  background: linear-gradient(135deg, rgba(15, 30, 61, 0.85) 0%, rgba(11, 19, 43, 0.9) 100%);
+  backdrop-filter: blur(12px);
+}
+
+.border-diesel-gold {
+  border-color: rgba(255, 215, 0, 0.4);
+}
+
+.border-diesel-blue {
+  border-color: rgba(0, 77, 152, 0.5);
+}
+
+.shadow-diesel-gold {
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.2);
+}
+
+.shadow-diesel-blue {
+  box-shadow: 0 4px 20px rgba(0, 77, 152, 0.25);
+}
+
+.text-diesel-gold {
+  color: #FFD700;
+}
+
+.bg-diesel-gold {
+  background: linear-gradient(135deg, #FFD700 0%, #F59E0B 100%);
+}
+
+.bg-diesel-blaugrana {
+  background: linear-gradient(135deg, #004D98 0%, #A50044 100%);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070D1E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD700;
+}
+
+/* Smooth animations */
+.transition-smooth {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+

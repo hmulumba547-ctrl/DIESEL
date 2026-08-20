@@ -1,0 +1,81 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_01",
+      "first_name": "Admin",
+      "last_name": "DIESEL ✖",
+      "email": "admin@diesel-x.com",
+      "phone": "+33612345678",
+      "country": "France",
+      "country_code": "FR",
+      "password_hash": "b8ac1fbd61edb76c75f3e0e8cff0ff61ca24e90f4738415e6bc0e25e952424f93308dce25cf1480ec8dc5ba8866856351d4b441670067267ecd01321833e765a",
+      "password_salt": "60754a08c481a9519a803c95d7c204c1",
+      "email_verified": true,
+      "phone_verified": true,
+      "role": "ADMIN",
+      "account_status": "ACTIVE",
+      "subscription_plan": "VIP PRO Lifetime",
+      "subscription_start": "2026-08-19T09:51:51.291Z",
+      "subscription_end": "2030-12-31T23:59:59.000Z",
+      "created_at": "2026-08-19T09:51:51.291Z",
+      "updated_at": "2026-08-19T09:51:53.166Z",
+      "last_login_at": "2026-08-19T09:51:53.166Z"
+    },
+    {
+      "id": "usr_vip_02",
+      "first_name": "Jean",
+      "last_name": "Dupont",
+      "email": "jean.dupont@email.com",
+      "phone": "+243812345678",
+      "country": "RD Congo",
+      "country_code": "CD",
+      "password_hash": "cf966db609e65205a3531acad99ad82130783495d8b074b39de19752217d89b5b214e7b3ec4bc76c88221339f1a616428708a84b4431b204786a7efba849e1b2",
+      "password_salt": "705f53080bc6dbada8fbc12ea946e353",
+      "email_verified": true,
+      "phone_verified": true,
+      "role": "PREMIUM",
+      "account_status": "ACTIVE",
+      "subscription_plan": "Pass 3 Mois (VIP PRO)",
+      "subscription_start": "2026-08-19T09:51:51.298Z",
+      "subscription_end": "2026-11-17T09:51:51.298Z",
+      "created_at": "2026-08-19T09:51:51.298Z",
+      "updated_at": "2026-08-19T09:51:51.298Z"
+    },
+    {
+      "id": "usr_free_03",
+      "first_name": "Amine",
+      "last_name": "Kader",
+      "email": "amine.kader@email.com",
+      "phone": "+212612345678",
+      "country": "Maroc",
+      "country_code": "MA",
+      "password_hash": "fbc0327ff78c5f2c4408f683d16edaf2d02d64715a950fd9227dbef542c4187a76a1011d2fe3aa633ce9f4896ea499f009cbc2e534c02037917055c5150567f9",
+      "password_salt": "9db79fab277f494f0a6b9ed5b29eec86",
+      "email_verified": true,
+      "phone_verified": false,
+      "role": "FREE",
+      "account_status": "ACTIVE",
+      "created_at": "2026-08-19T09:51:51.304Z",
+      "updated_at": "2026-08-19T09:51:51.304Z"
+    }
+  ],
+  "otps": [],
+  "sessions": [
+    {
+      "token": "dx_jwt_e917535e30c8c8b1ac3d7dd8a5db47b95a4d1c9c0d181d7b6e3829ec0639d020",
+      "user_id": "usr_admin_01",
+      "expires_at": 1789725113166,
+      "created_at": "2026-08-19T09:51:53.166Z"
+    }
+  ],
+  "loginHistory": [
+    {
+      "id": "log_63d65758ea89",
+      "user_id": "usr_admin_01",
+      "ip_address": "127.0.0.1",
+      "user_agent": "curl/7.88.1",
+      "status": "SUCCESS",
+      "timestamp": "2026-08-19T09:51:53.167Z"
+    }
+  ]
+}

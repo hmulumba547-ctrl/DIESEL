@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix DIESEL ✖",
+  "description": "Plateforme intelligente d\u0027analyse et de statistiques football en temps réel (30 derniers matchs, H2H, 1ère mi-temps, scores fréquents, Value Bet, Live, cotes \u0026 IA)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
